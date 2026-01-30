@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "ChristopherGroup.API\\ChristopherGroup.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

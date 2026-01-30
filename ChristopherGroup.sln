@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChristopherGroup.API", "ChristopherGroup.API\ChristopherGroup.API.csproj", "{DA252B4D-60CC-452F-98E1-0BE5E2BF8906}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChristopherGroup.PWA", "ChristopherGroup.PWA\ChristopherGroup.PWA.csproj", "{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DA252B4D-60CC-452F-98E1-0BE5E2BF8906}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA252B4D-60CC-452F-98E1-0BE5E2BF8906}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA252B4D-60CC-452F-98E1-0BE5E2BF8906}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA252B4D-60CC-452F-98E1-0BE5E2BF8906}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {57FD0D14-B514-4672-AC31-A9498A648F92}
+	EndGlobalSection
+EndGlobal

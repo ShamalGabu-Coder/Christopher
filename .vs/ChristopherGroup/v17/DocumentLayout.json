@@ -1,0 +1,553 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|d:\\anjali\\project\\christophergroup\\christophergroup (3)\\christophergroup\\christophergroup.pwa\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|solutionrelative:christophergroup.pwa\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|d:\\anjali\\project\\christophergroup\\christophergroup (3)\\christophergroup\\christophergroup.pwa\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|solutionrelative:christophergroup.pwa\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|d:\\anjali\\project\\christophergroup\\christophergroup (3)\\christophergroup\\christophergroup.pwa\\pages\\account\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|solutionrelative:christophergroup.pwa\\pages\\account\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|d:\\anjali\\project\\christophergroup\\christophergroup (3)\\christophergroup\\christophergroup.pwa\\wwwroot\\css\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|solutionrelative:christophergroup.pwa\\wwwroot\\css\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|d:\\anjali\\project\\christophergroup\\christophergroup (3)\\christophergroup\\christophergroup.pwa\\wwwroot\\manifest.webmanifest||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|solutionrelative:christophergroup.pwa\\wwwroot\\manifest.webmanifest||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA252B4D-60CC-452F-98E1-0BE5E2BF8906}|ChristopherGroup.API\\ChristopherGroup.API.csproj|d:\\anjali\\project\\christophergroup\\christophergroup (3)\\christophergroup\\christophergroup.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA252B4D-60CC-452F-98E1-0BE5E2BF8906}|ChristopherGroup.API\\ChristopherGroup.API.csproj|solutionrelative:christophergroup.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|d:\\anjali\\project\\christophergroup\\christophergroup (3)\\christophergroup\\christophergroup.pwa\\pages\\dashboardskeleton.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|solutionrelative:christophergroup.pwa\\pages\\dashboardskeleton.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|d:\\anjali\\project\\christophergroup\\christophergroup (3)\\christophergroup\\christophergroup.pwa\\layout\\christopherlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|solutionrelative:christophergroup.pwa\\layout\\christopherlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|d:\\anjali\\project\\christophergroup\\christophergroup (3)\\christophergroup\\christophergroup.pwa\\layout\\navmenu.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|solutionrelative:christophergroup.pwa\\layout\\navmenu.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|d:\\anjali\\project\\christophergroup\\christophergroup (3)\\christophergroup\\christophergroup.pwa\\wwwroot\\css\\assets\\css\\theme.rtl.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|solutionrelative:christophergroup.pwa\\wwwroot\\css\\assets\\css\\theme.rtl.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|d:\\anjali\\project\\christophergroup\\christophergroup (3)\\christophergroup\\christophergroup.pwa\\wwwroot\\css\\assets\\css\\theme.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|solutionrelative:christophergroup.pwa\\wwwroot\\css\\assets\\css\\theme.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|d:\\anjali\\project\\christophergroup\\christophergroup (3)\\christophergroup\\christophergroup.pwa\\wwwroot\\css\\bootstrap\\bootstrap.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|solutionrelative:christophergroup.pwa\\wwwroot\\css\\bootstrap\\bootstrap.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|d:\\anjali\\project\\christophergroup\\christophergroup (3)\\christophergroup\\christophergroup.pwa\\wwwroot\\css\\dashboard.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|solutionrelative:christophergroup.pwa\\wwwroot\\css\\dashboard.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|d:\\anjali\\project\\christophergroup\\christophergroup (3)\\christophergroup\\christophergroup.pwa\\services\\registeredclaimsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|solutionrelative:christophergroup.pwa\\services\\registeredclaimsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA252B4D-60CC-452F-98E1-0BE5E2BF8906}|ChristopherGroup.API\\ChristopherGroup.API.csproj|d:\\anjali\\project\\christophergroup\\christophergroup (3)\\christophergroup\\christophergroup.api\\controllers\\registeredclaimscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA252B4D-60CC-452F-98E1-0BE5E2BF8906}|ChristopherGroup.API\\ChristopherGroup.API.csproj|solutionrelative:christophergroup.api\\controllers\\registeredclaimscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|d:\\anjali\\project\\christophergroup\\christophergroup (3)\\christophergroup\\christophergroup.pwa\\wwwroot\\css\\assets\\icons\\all.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|solutionrelative:christophergroup.pwa\\wwwroot\\css\\assets\\icons\\all.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|d:\\anjali\\project\\christophergroup\\christophergroup (3)\\christophergroup\\christophergroup.pwa\\services\\httpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|solutionrelative:christophergroup.pwa\\services\\httpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|d:\\anjali\\project\\christophergroup\\christophergroup (3)\\christophergroup\\christophergroup.pwa\\wwwroot\\css\\assets\\vendor\\chart.js\\dist\\chart.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|solutionrelative:christophergroup.pwa\\wwwroot\\css\\assets\\vendor\\chart.js\\dist\\chart.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|d:\\anjali\\project\\christophergroup\\christophergroup (3)\\christophergroup\\christophergroup.pwa\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|solutionrelative:christophergroup.pwa\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|d:\\anjali\\project\\christophergroup\\christophergroup (3)\\christophergroup\\christophergroup.pwa\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|solutionrelative:christophergroup.pwa\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA252B4D-60CC-452F-98E1-0BE5E2BF8906}|ChristopherGroup.API\\ChristopherGroup.API.csproj|d:\\anjali\\project\\christophergroup\\christophergroup (3)\\christophergroup\\christophergroup.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA252B4D-60CC-452F-98E1-0BE5E2BF8906}|ChristopherGroup.API\\ChristopherGroup.API.csproj|solutionrelative:christophergroup.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA252B4D-60CC-452F-98E1-0BE5E2BF8906}|ChristopherGroup.API\\ChristopherGroup.API.csproj|d:\\anjali\\project\\christophergroup\\christophergroup (3)\\christophergroup\\christophergroup.api\\model\\christophergroupcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA252B4D-60CC-452F-98E1-0BE5E2BF8906}|ChristopherGroup.API\\ChristopherGroup.API.csproj|solutionrelative:christophergroup.api\\model\\christophergroupcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA252B4D-60CC-452F-98E1-0BE5E2BF8906}|ChristopherGroup.API\\ChristopherGroup.API.csproj|d:\\anjali\\project\\christophergroup\\christophergroup (3)\\christophergroup\\christophergroup.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DA252B4D-60CC-452F-98E1-0BE5E2BF8906}|ChristopherGroup.API\\ChristopherGroup.API.csproj|solutionrelative:christophergroup.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Arpita\\AppData\\Local\\Temp\\.vsdbgsrc\\4a2c823b8162ae646d5d4a046be28fd67b4977cd9fc49bbc3d7566af51eb3d68\\Socket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|d:\\anjali\\project\\christophergroup\\christophergroup (3)\\christophergroup\\christophergroup.pwa\\wwwroot\\service-worker.published.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|solutionrelative:christophergroup.pwa\\wwwroot\\service-worker.published.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|d:\\anjali\\project\\christophergroup\\christophergroup (3)\\christophergroup\\christophergroup.pwa\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|solutionrelative:christophergroup.pwa\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA252B4D-60CC-452F-98E1-0BE5E2BF8906}|ChristopherGroup.API\\ChristopherGroup.API.csproj|d:\\anjali\\project\\christophergroup\\christophergroup (3)\\christophergroup\\christophergroup.api\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA252B4D-60CC-452F-98E1-0BE5E2BF8906}|ChristopherGroup.API\\ChristopherGroup.API.csproj|solutionrelative:christophergroup.api\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|d:\\anjali\\project\\christophergroup\\christophergroup (3)\\christophergroup\\christophergroup.pwa\\services\\localstorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|solutionrelative:christophergroup.pwa\\services\\localstorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|d:\\anjali\\project\\christophergroup\\christophergroup (3)\\christophergroup\\christophergroup.pwa\\services\\stringconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|solutionrelative:christophergroup.pwa\\services\\stringconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|d:\\anjali\\project\\christophergroup\\christophergroup (3)\\christophergroup\\christophergroup.pwa\\wwwroot\\css\\assets\\js\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{E01F3C5E-68F2-4C0B-BED5-F80002AB1AE2}|ChristopherGroup.PWA\\ChristopherGroup.PWA.csproj|solutionrelative:christophergroup.pwa\\wwwroot\\css\\assets\\js\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "index.html",
+              "DocumentMoniker": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "ChristopherGroup.PWA\\wwwroot\\index.html",
+              "ToolTip": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\wwwroot\\index.html",
+              "RelativeToolTip": "ChristopherGroup.PWA\\wwwroot\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-30T07:29:59.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DashboardSkeleton.razor",
+              "DocumentMoniker": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\Pages\\DashboardSkeleton.razor",
+              "RelativeDocumentMoniker": "ChristopherGroup.PWA\\Pages\\DashboardSkeleton.razor",
+              "ToolTip": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\Pages\\DashboardSkeleton.razor",
+              "RelativeToolTip": "ChristopherGroup.PWA\\Pages\\DashboardSkeleton.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T07:38:38.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Home.razor",
+              "DocumentMoniker": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "ChristopherGroup.PWA\\Pages\\Home.razor",
+              "ToolTip": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\Pages\\Home.razor",
+              "RelativeToolTip": "ChristopherGroup.PWA\\Pages\\Home.razor",
+              "ViewState": "AgIAAGgBAAAAAAAAAAAAAHABAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T06:06:02.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.API\\Program.cs",
+              "RelativeDocumentMoniker": "ChristopherGroup.API\\Program.cs",
+              "ToolTip": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.API\\Program.cs",
+              "RelativeToolTip": "ChristopherGroup.API\\Program.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAIBZwFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T06:34:27.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "manifest.webmanifest",
+              "DocumentMoniker": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\wwwroot\\manifest.webmanifest",
+              "RelativeDocumentMoniker": "ChristopherGroup.PWA\\wwwroot\\manifest.webmanifest",
+              "ToolTip": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\wwwroot\\manifest.webmanifest",
+              "RelativeToolTip": "ChristopherGroup.PWA\\wwwroot\\manifest.webmanifest",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-11T13:20:54.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.razor",
+              "DocumentMoniker": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\Pages\\Account\\Login.razor",
+              "RelativeDocumentMoniker": "ChristopherGroup.PWA\\Pages\\Account\\Login.razor",
+              "ToolTip": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\Pages\\Account\\Login.razor",
+              "RelativeToolTip": "ChristopherGroup.PWA\\Pages\\Account\\Login.razor",
+              "ViewState": "AgIAAIQAAAAAAAAAAIBZwJkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T12:05:58.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "app.css",
+              "DocumentMoniker": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\wwwroot\\css\\app.css",
+              "RelativeDocumentMoniker": "ChristopherGroup.PWA\\wwwroot\\css\\app.css",
+              "ToolTip": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\wwwroot\\css\\app.css",
+              "RelativeToolTip": "ChristopherGroup.PWA\\wwwroot\\css\\app.css",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBZwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-15T11:01:02.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ChristopherLayout.razor",
+              "DocumentMoniker": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\Layout\\ChristopherLayout.razor",
+              "RelativeDocumentMoniker": "ChristopherGroup.PWA\\Layout\\ChristopherLayout.razor",
+              "ToolTip": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\Layout\\ChristopherLayout.razor",
+              "RelativeToolTip": "ChristopherGroup.PWA\\Layout\\ChristopherLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T12:18:49.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NavMenu.razor.css",
+              "DocumentMoniker": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\Layout\\NavMenu.razor.css",
+              "RelativeDocumentMoniker": "ChristopherGroup.PWA\\Layout\\NavMenu.razor.css",
+              "ToolTip": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\Layout\\NavMenu.razor.css",
+              "RelativeToolTip": "ChristopherGroup.PWA\\Layout\\NavMenu.razor.css",
+              "ViewState": "AgIAAJEAAAAAAAAAAIBZwDEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-11T06:17:00.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "theme.rtl.min.css",
+              "DocumentMoniker": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\wwwroot\\css\\assets\\css\\theme.rtl.min.css",
+              "RelativeDocumentMoniker": "ChristopherGroup.PWA\\wwwroot\\css\\assets\\css\\theme.rtl.min.css",
+              "ToolTip": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\wwwroot\\css\\assets\\css\\theme.rtl.min.css",
+              "RelativeToolTip": "ChristopherGroup.PWA\\wwwroot\\css\\assets\\css\\theme.rtl.min.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-16T11:39:03.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "theme.min.css",
+              "DocumentMoniker": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\wwwroot\\css\\assets\\css\\theme.min.css",
+              "RelativeDocumentMoniker": "ChristopherGroup.PWA\\wwwroot\\css\\assets\\css\\theme.min.css",
+              "ToolTip": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\wwwroot\\css\\assets\\css\\theme.min.css",
+              "RelativeToolTip": "ChristopherGroup.PWA\\wwwroot\\css\\assets\\css\\theme.min.css",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAQwAEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-09T12:55:59.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "bootstrap.min.css",
+              "DocumentMoniker": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\wwwroot\\css\\bootstrap\\bootstrap.min.css",
+              "RelativeDocumentMoniker": "ChristopherGroup.PWA\\wwwroot\\css\\bootstrap\\bootstrap.min.css",
+              "ToolTip": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\wwwroot\\css\\bootstrap\\bootstrap.min.css",
+              "RelativeToolTip": "ChristopherGroup.PWA\\wwwroot\\css\\bootstrap\\bootstrap.min.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAADbqQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-16T09:20:44.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "dashboard.css",
+              "DocumentMoniker": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\wwwroot\\css\\dashboard.css",
+              "RelativeDocumentMoniker": "ChristopherGroup.PWA\\wwwroot\\css\\dashboard.css",
+              "ToolTip": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\wwwroot\\css\\dashboard.css",
+              "RelativeToolTip": "ChristopherGroup.PWA\\wwwroot\\css\\dashboard.css",
+              "ViewState": "AgIAAIUAAAAAAAAAAIBZwJIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-11T07:39:43.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RegisteredClaimsService.cs",
+              "DocumentMoniker": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\Services\\RegisteredClaimsService.cs",
+              "RelativeDocumentMoniker": "ChristopherGroup.PWA\\Services\\RegisteredClaimsService.cs",
+              "ToolTip": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\Services\\RegisteredClaimsService.cs",
+              "RelativeToolTip": "ChristopherGroup.PWA\\Services\\RegisteredClaimsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T05:59:23.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HttpService.cs",
+              "DocumentMoniker": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\Services\\HttpService.cs",
+              "RelativeDocumentMoniker": "ChristopherGroup.PWA\\Services\\HttpService.cs",
+              "ToolTip": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\Services\\HttpService.cs",
+              "RelativeToolTip": "ChristopherGroup.PWA\\Services\\HttpService.cs",
+              "ViewState": "AgIAAAEBAAAAAAAAAAD4vwoBAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T13:00:41.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RegisteredClaimsController.cs",
+              "DocumentMoniker": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.API\\Controllers\\RegisteredClaimsController.cs",
+              "RelativeDocumentMoniker": "ChristopherGroup.API\\Controllers\\RegisteredClaimsController.cs",
+              "ToolTip": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.API\\Controllers\\RegisteredClaimsController.cs",
+              "RelativeToolTip": "ChristopherGroup.API\\Controllers\\RegisteredClaimsController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAkwA8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T10:06:08.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "all.min.css",
+              "DocumentMoniker": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\wwwroot\\css\\assets\\icons\\all.min.css",
+              "RelativeDocumentMoniker": "ChristopherGroup.PWA\\wwwroot\\css\\assets\\icons\\all.min.css",
+              "ToolTip": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\wwwroot\\css\\assets\\icons\\all.min.css",
+              "RelativeToolTip": "ChristopherGroup.PWA\\wwwroot\\css\\assets\\icons\\all.min.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAADRKwUAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-15T09:18:44.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "ChristopherGroup.PWA\\Services\\UserService.cs",
+              "ToolTip": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\Services\\UserService.cs",
+              "RelativeToolTip": "ChristopherGroup.PWA\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T12:56:35.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "chart.js",
+              "DocumentMoniker": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\wwwroot\\css\\assets\\vendor\\chart.js\\dist\\chart.js",
+              "RelativeDocumentMoniker": "ChristopherGroup.PWA\\wwwroot\\css\\assets\\vendor\\chart.js\\dist\\chart.js",
+              "ToolTip": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\wwwroot\\css\\assets\\vendor\\chart.js\\dist\\chart.js",
+              "RelativeToolTip": "ChristopherGroup.PWA\\wwwroot\\css\\assets\\vendor\\chart.js\\dist\\chart.js",
+              "ViewState": "AgIAAK0EAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-15T05:57:42.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "App.razor",
+              "DocumentMoniker": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\App.razor",
+              "RelativeDocumentMoniker": "ChristopherGroup.PWA\\App.razor",
+              "ToolTip": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\App.razor",
+              "RelativeToolTip": "ChristopherGroup.PWA\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T05:38:14.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.API\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "ChristopherGroup.API\\WeatherForecast.cs",
+              "ToolTip": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.API\\WeatherForecast.cs",
+              "RelativeToolTip": "ChristopherGroup.API\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T04:53:38.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ChristopherGroupContext.cs",
+              "DocumentMoniker": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.API\\Model\\ChristopherGroupContext.cs",
+              "RelativeDocumentMoniker": "ChristopherGroup.API\\Model\\ChristopherGroupContext.cs",
+              "ToolTip": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.API\\Model\\ChristopherGroupContext.cs",
+              "RelativeToolTip": "ChristopherGroup.API\\Model\\ChristopherGroupContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T13:20:32.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "ChristopherGroup.API\\appsettings.Development.json",
+              "ToolTip": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.API\\appsettings.Development.json",
+              "RelativeToolTip": "ChristopherGroup.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-10T13:42:39.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Socket.cs",
+              "DocumentMoniker": "C:\\Users\\Arpita\\AppData\\Local\\Temp\\.vsdbgsrc\\4a2c823b8162ae646d5d4a046be28fd67b4977cd9fc49bbc3d7566af51eb3d68\\Socket.cs",
+              "ToolTip": "C:\\Users\\Arpita\\AppData\\Local\\Temp\\.vsdbgsrc\\4a2c823b8162ae646d5d4a046be28fd67b4977cd9fc49bbc3d7566af51eb3d68\\Socket.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T13:31:01.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "service-worker.published.js",
+              "DocumentMoniker": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\wwwroot\\service-worker.published.js",
+              "RelativeDocumentMoniker": "ChristopherGroup.PWA\\wwwroot\\service-worker.published.js",
+              "ToolTip": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\wwwroot\\service-worker.published.js",
+              "RelativeToolTip": "ChristopherGroup.PWA\\wwwroot\\service-worker.published.js",
+              "ViewState": "AgIAADEAAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-11T13:37:15.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\_Imports.razor",
+              "RelativeDocumentMoniker": "ChristopherGroup.PWA\\_Imports.razor",
+              "ToolTip": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\_Imports.razor",
+              "RelativeToolTip": "ChristopherGroup.PWA\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T04:59:12.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.API\\Model\\User.cs",
+              "RelativeDocumentMoniker": "ChristopherGroup.API\\Model\\User.cs",
+              "ToolTip": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.API\\Model\\User.cs",
+              "RelativeToolTip": "ChristopherGroup.API\\Model\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T13:27:52.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "LocalStorageService.cs",
+              "DocumentMoniker": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\Services\\LocalStorageService.cs",
+              "RelativeDocumentMoniker": "ChristopherGroup.PWA\\Services\\LocalStorageService.cs",
+              "ToolTip": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\Services\\LocalStorageService.cs",
+              "RelativeToolTip": "ChristopherGroup.PWA\\Services\\LocalStorageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T13:02:42.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "StringConverter.cs",
+              "DocumentMoniker": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\Services\\StringConverter.cs",
+              "RelativeDocumentMoniker": "ChristopherGroup.PWA\\Services\\StringConverter.cs",
+              "ToolTip": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\Services\\StringConverter.cs",
+              "RelativeToolTip": "ChristopherGroup.PWA\\Services\\StringConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T13:01:41.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "index.js",
+              "DocumentMoniker": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\wwwroot\\css\\assets\\js\\index.js",
+              "RelativeDocumentMoniker": "ChristopherGroup.PWA\\wwwroot\\css\\assets\\js\\index.js",
+              "ToolTip": "D:\\Anjali\\Project\\ChristopherGroup\\ChristopherGroup (3)\\ChristopherGroup\\ChristopherGroup.PWA\\wwwroot\\css\\assets\\js\\index.js",
+              "RelativeToolTip": "ChristopherGroup.PWA\\wwwroot\\css\\assets\\js\\index.js",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAUwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-10T05:31:49.103Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

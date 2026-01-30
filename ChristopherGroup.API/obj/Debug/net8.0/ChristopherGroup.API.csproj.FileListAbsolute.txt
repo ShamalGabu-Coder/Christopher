@@ -1,0 +1,181 @@
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\appsettings.Development.json
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\appsettings.json
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\ChristopherGroup.API.staticwebassets.endpoints.json
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\ChristopherGroup.API.exe
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\ChristopherGroup.API.deps.json
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\ChristopherGroup.API.runtimeconfig.json
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\ChristopherGroup.API.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\ChristopherGroup.API.pdb
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Azure.Core.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Azure.Identity.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\System.ClientModel.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\System.Text.Json.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\ChristopherGroup.API.csproj.AssemblyReference.cache
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\ChristopherGroup.API.GeneratedMSBuildEditorConfig.editorconfig
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\ChristopherGroup.API.AssemblyInfoInputs.cache
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\ChristopherGroup.API.AssemblyInfo.cs
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\ChristopherGroup.API.csproj.CoreCompileInputs.cache
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\ChristopherGroup.API.MvcApplicationPartsAssemblyInfo.cs
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\ChristopherGroup.API.MvcApplicationPartsAssemblyInfo.cache
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\scopedcss\bundle\ChristopherGroup.API.styles.css
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\staticwebassets.build.json
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\staticwebassets.development.json
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\staticwebassets\msbuild.ChristopherGroup.API.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\staticwebassets\msbuild.ChristopherGroup.API.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\staticwebassets\msbuild.build.ChristopherGroup.API.props
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.ChristopherGroup.API.props
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.ChristopherGroup.API.props
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\staticwebassets.pack.json
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\Christop.E35CC1A3.Up2Date
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\ChristopherGroup.API.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\refint\ChristopherGroup.API.dll
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\ChristopherGroup.API.pdb
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\ChristopherGroup.API.genruntimeconfig.cache
+D:\Arpita\Xcode\.NETMVCCore\MVCCoreApp\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\ref\ChristopherGroup.API.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\appsettings.Development.json
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\appsettings.json
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\ChristopherGroup.API.staticwebassets.endpoints.json
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\ChristopherGroup.API.exe
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\ChristopherGroup.API.deps.json
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\ChristopherGroup.API.runtimeconfig.json
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\ChristopherGroup.API.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\ChristopherGroup.API.pdb
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Azure.Core.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Azure.Identity.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\System.ClientModel.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\System.Text.Json.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\ChristopherGroup.API.csproj.AssemblyReference.cache
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\ChristopherGroup.API.GeneratedMSBuildEditorConfig.editorconfig
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\ChristopherGroup.API.AssemblyInfoInputs.cache
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\ChristopherGroup.API.AssemblyInfo.cs
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\ChristopherGroup.API.csproj.CoreCompileInputs.cache
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\ChristopherGroup.API.MvcApplicationPartsAssemblyInfo.cs
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\ChristopherGroup.API.MvcApplicationPartsAssemblyInfo.cache
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\scopedcss\bundle\ChristopherGroup.API.styles.css
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\staticwebassets.build.json
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\staticwebassets.development.json
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\Christop.E35CC1A3.Up2Date
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\ChristopherGroup.API.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\refint\ChristopherGroup.API.dll
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\ChristopherGroup.API.pdb
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\ChristopherGroup.API.genruntimeconfig.cache
+D:\Anjali\Project\ChristopherGroup\ChristopherGroup (3)\ChristopherGroup\ChristopherGroup.API\obj\Debug\net8.0\ref\ChristopherGroup.API.dll

@@ -1,0 +1,590 @@
+﻿@page "/home"
+@using Radzen
+@using Radzen.Blazor
+@using BootstrapBlazor.Components
+
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+<style>
+    .card-main{
+        background: #ffffff;
+        border-radius: 16px;
+        padding: 10px 10px;
+        border: 2px solid #e3e3e3;
+        box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.12);
+    }
+
+    .main-card {
+        background: #ffffff;
+        border-radius: 16px;
+        padding: 22px 30px;
+        box-shadow: 0px 3px 10px rgba(0,0,0,0.07);
+        border: 1px solid #e6e6e6;
+        font-family: 'Inter', sans-serif;
+    }
+
+    .section-title {
+        font-size: 20px;
+        font-weight: 600;
+        color: #3a3a3a;
+        margin-bottom: 12px;
+    }
+
+    .item-box {
+        border-radius: 14px;
+        border: 1px solid #e5e5e5;
+        padding: 18px 22px;
+        background: #fff;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    }
+
+    .icon-panel {
+        width: 65px;
+        height: 75px;
+        border-radius: 12px;
+        margin-right: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .green-bg {
+        background: #e8f8ed;
+        border-left: 6px solid #1bb55c;
+    }
+
+    .blue-bg {
+        background: #e6efff;
+        border-left: 6px solid #0055d4;
+    }
+
+    .grey-bg {
+        background: #ececec;
+        border-left: 6px solid #555;
+    }
+
+    .name-text {
+        font-size: 15px;
+        color: #666;
+    }
+
+    .amount-text {
+        font-size: 22px;
+        font-weight: 700;
+        color: #222;
+        margin-top: 6px;
+    }
+
+    .facility-container {
+        display: flex;
+        gap: 16px;
+    }
+
+    .facility-card {
+        background: #ffffff;
+        border-radius: 16px;
+        padding: 20px 10px;
+        border: 1px solid #d9d9d9;
+        box-shadow: 0px 3px 20px rgba(0,0,0,0.10);
+        display: flex;
+        align-items: center;
+        justify-content:center;
+    }
+
+    .facility-green {
+        border: 2px solid #1bb55c;
+    }
+
+    .facility-red {
+        border: 2px solid #d54444;
+    }
+
+    .facility-inner {
+        width: 100%;
+    }
+
+    .facility-title-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .facility-title {
+        font-size: 15px;
+        color: #555;
+    }
+
+    .icon-left-container {
+        display: flex;
+        justify-content: center;
+        margin-right: 15px;
+    }
+
+    .facility-hr {
+        border-top: 1px solid #dcdcdc;
+        margin: 6px 0 10px 0;
+    }
+
+    .facility-amount {
+        font-size: 22px;
+        font-weight: 700;
+        color: #222;
+        margin-bottom: 5px;
+    }
+
+    .facility-used {
+        font-size: 14px;
+        color: #444;
+        margin-bottom: 4px;
+    }
+
+    .facility-total {
+        font-size: 14px;
+        color: #444;
+        margin-top: 4px;
+        text-align: right;
+    }
+
+    .progress-bg {
+        background: #e4e4e4;
+        height: 14px;
+        width: 100%;
+        border-radius: 20px;
+    }
+
+    .progress-fill {
+        background: #1bb55c;
+        height: 100%;
+        width: 60%;
+        border-radius: 20px;
+    }
+
+    .material-icons {
+        font-size: 22px;
+        color: #555;
+    }
+
+    .zero-card {
+        background: #ffffff;
+        border-radius: 16px;
+        padding: 20px 24px;
+        border: 1px solid #dddddd;
+        box-shadow: 0px 3px 10px rgba(0, 0, 0, .10);
+    }
+
+    .zero-left-icon {
+        font-size: 42px;
+        margin-right: 16px;
+        color: #555;
+    }
+
+    .zero-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .zero-title {
+        font-size: 15px;
+        color: #444;
+    }
+
+    .zero-hr {
+        border-top: 1px solid #dcdcdc;
+        margin: 6px 0 10px 0;
+    }
+
+    .zero-number {
+        font-size: 24px;
+        font-weight: 700;
+        color: #222;
+        margin-top: 6px;
+    }
+
+    .material-icons {
+        font-size: 22px;
+        color: #555;
+        cursor: pointer;
+    }
+
+    .zero-body {
+        display: flex;
+        align-items: center;
+    }
+
+     .footer-box {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 18px;
+        border-radius: 14px;
+        background: #fff;
+        border: 1px solid #e5e5e5;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    }
+
+       .cash-card {
+        background: #ffffff;
+        border-radius: 10px;
+        padding: 5px 5px;
+        border: 2px solid #e3e3e3;
+        box-shadow: 0px 3px 20px rgba(0,0,0,0.12);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .left-box {
+        display: flex;
+        align-items: center;
+        margin-right: 15px;
+    }
+
+    .right-box{
+        flex:1;
+        margin-right: 18px;
+    }
+
+    .icon-box {
+        width: 70px;
+        height: 85px;
+        border-radius: 5px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .green-icon {
+        background: #28b45e;
+        border-color: #28b45e;
+    }
+
+    .blue-icon {
+        background: #0a4cc9;
+        border-color: #0a4cc9;
+    }
+
+    .grey-icon {
+        background: #505050;
+        border-color: #505050;
+    }
+
+    .title-text {
+        font-weight: 500;
+        font-size: 15px;
+        color: #555;
+        margin-bottom: 4px;
+    }
+
+    .title-container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .separator {
+        border-top: 2px solid #a9a9a9;
+        width: 100%;
+        margin: 3px 0;
+    }
+
+    .mat-icon {
+        font-size: 22px;
+        color: #555;
+        cursor: pointer;
+    }
+
+    .headline {
+        padding-left: 20px;
+        color: #555;
+    }
+
+    .facility-health-card .health-content {
+        display: none;
+    }
+
+    .health-icon{
+        margin-right:0px;
+    }
+
+    @@media (max-width: 768px) {
+        .health-content {
+            display: block !important;
+        }
+
+    }
+
+
+    @@media (max-width: 768px) {
+        .facility-available-card{
+            flex-direction: column; 
+            align-items: flex-start;
+            padding: 15px;
+        }
+
+        .facility-available-card .icon-left-container {
+            margin-bottom: 12px;
+        }
+
+        .facility-available-card .available-top,
+        .facility-available-card .available-bottom {
+            width: 100%;
+            margin-right: 0;
+        }
+
+        .available-bottom {
+            margin-top: 15px;
+        }
+
+        .available-bottom .progress-bg {
+            width: 100%;
+        }
+
+    }
+</style>
+
+
+<div class="container mt-4">
+
+    <!-- CASH SECTION -->
+    <div class="card-main">
+
+        <h4 class="mb-3 headline">Cash</h4>
+
+        <div class="row g-4">
+
+            <!-- GREEN BUTTON -->
+            <div class="col-md-4">
+                <div class="cash-card">
+
+                    <div class="left-box">
+                        <div class="icon-box green-icon">
+                            <span class="material-icons" style="font-size:60px; color:#e7f6ed;">traffic</span>
+                        </div>
+                    </div>
+                    <div class="right-box">
+                        <div class="title-container">
+                            <div class="title-text">Green Button</div>
+                            <span class="material-icons mat-icon">open_in_new</span>
+                            <img src="/icons/arrow-right-circle.svg" width="22" />
+                        </div>
+
+                        <div class="separator mt-2"></div>
+
+                        <div class="amount-text">R900 000.00</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BRIDGE -->
+            <div class="col-md-4">
+                <div class="cash-card">
+
+                    <div class="left-box">
+                        <div class="icon-box blue-icon">
+                            <span class="material-icons" style="font-size:60px; color:#e7f6ed;">water</span>
+                        </div>
+                    </div>
+                    <div class="right-box">
+                        <div class="title-container">
+                            <div class="title-text">Bridge</div>
+                            <span class="material-icons mat-icon">open_in_new</span>
+                        </div>
+
+                        <div class="separator mt-2"></div>
+
+                        <div class="amount-text">R1 500 000.00</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RNYP -->
+            <div class="col-md-4">
+                <div class="cash-card">
+
+                    <div class="left-box">
+                        <div class="icon-box grey-icon">
+                            <span class="material-icons" style="font-size:60px; color:#e7f6ed;">star</span>
+                        </div>
+                    </div>
+                    <div class="right-box">
+                        <div class="title-container">
+                            <div class="title-text">RNYP</div>
+                            <RadzenIcon Icon="arrow_forward_ios" />
+                            @* <span class="material-icons mat-icon">open_in_new</span> *@
+                        </div>
+
+                        <div class="separator mt-2"></div>
+
+                        <div class="amount-text">R700 000.00</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FACILITY STATUS -->
+    <div class="card-main mt-2">
+        <h4 class="mb-3 headline">Facility Status</h4>
+
+    <div class="row g-4">
+
+            <!-- FIRST CARD -->
+            <div class="col-md-2">
+                <div class="facility-card facility-green facility-health-card">
+                    <div class="icon-left-container health-icon">
+                        <span class="material-icons" style="font-size:75px; color:#1bb55c;">monitor_heart</span>
+                    </div>
+
+                    <div class="right-box health-content">
+                        <div class="title-container">
+                            <div class="title-text">Facility Health</div>
+                            <span class="material-icons mat-icon">open_in_new</span>
+                        </div>
+
+                        <div class="separator mt-2"></div>
+                        <div class="amount-text">Good</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECOND CARD -->
+            <div class="col-md-6">
+                <div class="facility-card facility-green facility-available-card">
+
+                    <div class="icon-left-container">
+                        <span class="material-icons" style="font-size:30px; margin-right:6px; color:#1bb55c;">donut_large</span>
+                    </div>
+
+                    <!-- TOP SECTION -->
+                    <div class="right-box available-top">
+                        <div class="title-container">
+                            <div class="title-text">Facility Available</div>
+                            <span class="material-icons mat-icon">open_in_new</span>
+                        </div>
+                        <div class="separator mt-2"></div>
+                        <div class="amount-text">R2 000 000.00</div>
+                    </div>
+
+                    <!-- BOTTOM SECTION -->
+                    <div class="right-box available-bottom">
+                        <div class="facility-used">Used: R3 000 000</div>
+                        <div class="progress-bg">
+                            <div class="progress-fill"></div>
+                        </div>
+                        <div class="facility-total">Total Facility R5 000 000</div>
+                    </div>
+
+                </div>
+            </div>
+
+
+
+        <!-- THIRD CARD (ACTION NEEDED) -->
+        <div class="col-md-4">
+            <div class="facility-card facility-red">
+
+                    <div class="icon-left-container">
+                        <span class="material-icons" style="font-size:32px; margin-right:6px; color:#d54444;">error</span>                       
+                    </div>
+
+                    <!-- TITLE ROW -->
+                    <div class="right-box">
+                        <div class="title-container">
+                            <div class="title-text">Action Needed o</div>
+                            <span class="material-icons mat-icon">open_in_new</span>
+                        </div>
+
+                        <div class="separator mt-2"></div>
+
+                        <div class="amount-text">R5 000 000.00</div>
+                    </div>
+            </div>
+        </div>
+
+    </div>
+
+    </div>
+    <!-- ZERO COST 36 MONTHS -->
+
+    <div class="card-main mt-2">
+        <h4 class="mb-3 headline">Zero Cost 36 Months</h4>
+
+    <div class="row g-4">
+
+        <!-- 1 RACE RANKING -->
+            <div class="col-md-4">
+                <div class="cash-card">
+
+                    <div class="left-box">
+                            <span class="material-icons zero-left-icon">military_tech</span>
+                    </div>
+                    <div class="right-box">
+                        <div class="title-container">
+                            <div class="title-text">Race Ranking</div>
+                            <span class="material-icons mat-icon">open_in_new</span>
+                        </div>
+
+                        <div class="separator mt-2"></div>
+
+                        <div class="zero-number">1st</div>
+                    </div>
+                </div>
+            </div>
+
+
+        <!-- 2 EANs APPROVED -->
+            <div class="col-md-4">
+                <div class="cash-card">
+
+                    <div class="left-box">
+                        <span class="material-icons zero-left-icon">how_to_reg</span>
+                    </div>
+                    <div class="right-box">
+                        <div class="title-container">
+                            <div class="title-text">EANs Approved</div>
+                            <span class="material-icons mat-icon">open_in_new</span>
+                        </div>
+
+                        <div class="separator mt-2"></div>
+
+                        <div class="zero-number">72</div>
+                    </div>
+                </div>
+            </div>
+
+        <!-- 3 EANs BOOKED -->
+            <div class="col-md-4">
+                <div class="cash-card">
+
+                    <div class="left-box">
+                        <span class="material-icons zero-left-icon">calendar_month</span>
+                    </div>
+                    <div class="right-box">
+                        <div class="title-container">
+                            <div class="title-text">EANs Booked</div>
+                            <span class="material-icons mat-icon">open_in_new</span>
+                        </div>
+
+                        <div class="separator mt-2"></div>
+
+                        <div class="d-flex justify-content-between align-items-center mt-1">
+                            <div class="zero-number">112</div>
+                            <a href="#" style="font-size: 13px; text-decoration: underline;">View History</a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+    </div>
+    </div>
+</div>
+
+@code {
+    class Item { public string Category { get; set; } public double Value { get; set; } }
+    Item[] data = new Item[]
+    {
+        new Item { Category = "Available", Value = 75 },
+        new Item { Category = "Remaining", Value = 25 }
+                                                                    };
+}

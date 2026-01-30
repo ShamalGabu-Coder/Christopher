@@ -1,0 +1,46 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.BlazorWebAssembly">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ServiceWorkerAssetsManifest>service-worker-assets.js</ServiceWorkerAssetsManifest>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="wwwroot\css\assets\vendor\glightbox\.ddev\apache\README.apache.txt" />
+    <Content Include="wwwroot\css\assets\vendor\glightbox\.ddev\commands\db\README.txt" />
+    <Content Include="wwwroot\css\assets\vendor\glightbox\.ddev\commands\host\README.txt" />
+    <Content Include="wwwroot\css\assets\vendor\glightbox\.ddev\commands\solr\README.txt" />
+    <Content Include="wwwroot\css\assets\vendor\glightbox\.ddev\commands\web\README.txt" />
+    <Content Include="wwwroot\css\assets\vendor\glightbox\.ddev\homeadditions\README.txt" />
+    <Content Include="wwwroot\css\assets\vendor\glightbox\.ddev\nginx_full\README.nginx_full.txt" />
+    <Content Include="wwwroot\css\assets\vendor\glightbox\.ddev\providers\README.txt" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="wwwroot\css\assets\vendor\cleave.js\dist\.DS_Store" />
+    <None Include="wwwroot\css\assets\vendor\cleave.js\src\.DS_Store" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BootstrapBlazor" Version="8.0.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Authorization" Version="10.0.1" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.Authorization" Version="8.0.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly" Version="8.0.13" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.DevServer" Version="8.0.13" PrivateAssets="all" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageReference Include="Radzen.Blazor" Version="8.3.9" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ServiceWorker Include="wwwroot\service-worker.js" PublishedContent="wwwroot\service-worker.published.js" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Update="wwwroot\appsettings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,146 @@
+﻿/*
+.dashboard-container {
+    max-width: 900px;
+    margin: auto;
+    padding: 1rem;
+}
+
+.dashboard-cards, .dashboard-row {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 1rem;
+    flex: 1 1 200px;
+    min-width: 200px;
+}
+
+.terms-message {
+    background: #4caf50;
+    color: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.progress-bar {
+    background: #eee;
+    border-radius: 4px;
+    height: 10px;
+    width: 100%;
+}
+
+.progress {
+    background: #1976d2;
+    height: 10px;
+    border-radius: 4px;
+}
+
+.facility {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.facility-text {
+    text-align: center;
+}
+
+.registered-claims {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.5rem;
+}
+
+.good {
+    color: green;
+}
+
+.fair {
+    color: orange;
+}
+
+.bad {
+    color: red;
+}
+
+.skeleton {
+    background: #eee;
+    border-radius: 8px;
+    min-height: 40px;
+    margin-bottom: 1rem;
+    animation: pulse 1.5s infinite;
+}
+
+    .skeleton.card {
+        height: 80px;
+    }
+
+        .skeleton.card.wide {
+            height: 120px;
+        }
+
+    .skeleton.terms {
+        height: 40px;
+    }
+
+@keyframes pulse {
+    0% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+@media (max-width: 600px) {
+    .dashboard-cards, .dashboard-row {
+        flex-direction: column;
+    }
+
+    .registered-claims {
+        grid-template-columns: 1fr;
+    }
+}
+    */
+/*.skeleton-card {
+    background: #eee;
+    border-radius: 8px;
+    min-height: 80px;
+    margin-bottom: 1rem;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+.card-header {
+    font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+    .card-header {
+        font-size: 1rem;
+    }
+}
+    */

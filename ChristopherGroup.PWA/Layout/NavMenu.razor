@@ -1,0 +1,141 @@
+﻿@*@using Radzen.Blazor
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm px-3 py-2">
+        <a class="navbar-brand d-flex align-items-center" href="/">
+            <img src="/images/Christhopher-Group-logo.png" style="height:90px;" alt="Logo" />
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                <li class="nav-item" style="padding-top:0;"><a class="nav-link active" href="/">Overview</a></li>
+                <li class="nav-item"><a class="nav-link" href="/readytodraw">Ready to Draw</a></li>
+                <li class="nav-item"><a class="nav-link" href="/funding">Funding</a></li>
+                <li class="nav-item"><a class="nav-link" href="/expectedpayments">Expected Payments</a></li>
+                <li class="nav-item"><a class="nav-link" href="/facility">Facility</a></li>
+                <li class="nav-item"><a class="nav-link" href="/registeredclaims">Registered Claims</a></li>
+            </ul>
+            <div class="d-flex align-items-center ms-3">
+                <RadzenIcon Icon="notifications" Style="font-size:1.5rem;" />
+                <RadzenIcon Icon="account_circle" Style="font-size:1.5rem; margin-left:1rem;" />
+            </div>
+        </div>
+    </nav>*@
+<!--
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm px-3 py-2">
+    <a class="navbar-brand d-flex align-items-center" href="/">
+        <img src="/images/Christhopher-Group-logo.png" style="height:60px;" alt="Logo" />
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+            aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="/">Overview</a></li>
+            <li class="nav-item"><a class="nav-link" href="/readytodraw">Ready to Draw</a></li>
+            <li class="nav-item"><a class="nav-link" href="/funding">Funding</a></li>
+            <li class="nav-item"><a class="nav-link" href="/expectedpayments">Expected Payments</a></li>
+            <li class="nav-item"><a class="nav-link" href="/facility">Facility</a></li>
+            <li class="nav-item"><a class="nav-link" href="/registeredclaims">Registered Claims</a></li>
+        </ul>
+        <div class="d-flex align-items-center ms-3">
+            <RadzenIcon Icon="notifications" Style="font-size:1.5rem;" />
+            <RadzenIcon Icon="account_circle" Style="font-size:1.5rem; margin-left:1rem;" />
+        </div>
+        <div class="d-flex align-items-center ms-3">-->
+@*<span class="me-2">@UserService.UserName</span>*@
+@*@if (UserService.IsAuthenticated)
+    {
+        <button class="btn btn-outline-secondary btn-sm" @onclick="Logout">Logout</button>
+    }
+    else
+    {
+        <a class="btn btn-primary btn-sm" href="/account/login">Login</a>
+    }*@
+<!--</div>
+    </div>
+</nav>-->
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm px-3 py-2">
+    <a class="navbar-brand" href="/">
+        <img src="/images/Christhopher-Group-logo.png" style="height:60px;" />
+    </a>
+
+    <!-- TOGGLER -->
+    <button class="navbar-toggler"
+            type="button"
+            @onclick="ToggleMenu" style="border-radius:5px;">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- COLLAPSE -->
+    <div class="navbar-collapse collapse @(isOpen ? "show" : "")">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+                <NavLink href="/" Match="NavLinkMatch.All"
+                         class="nav-link nav-underline"
+                         @onclick="CloseMenu">
+                    Overview
+                </NavLink>
+            </li>
+            <li class="nav-item">
+                <NavLink href="/readytodraw" class="nav-link nav-underline"
+                         @onclick="CloseMenu">
+                    Ready to Draw
+                </NavLink>
+            </li>
+            <li class="nav-item">
+                <NavLink href="/funding" class="nav-link nav-underline"
+                         @onclick="CloseMenu">
+                    Funding
+                </NavLink>
+            </li>
+            <li class="nav-item">
+                <NavLink href="/expectedpayments" class="nav-link nav-underline"
+                         @onclick="CloseMenu">
+                    Expected Payments
+                </NavLink>
+            </li>
+            <li class="nav-item">
+                <NavLink href="/facility" class="nav-link nav-underline"
+                         @onclick="CloseMenu">
+                    Facility
+                </NavLink>
+            </li>
+            <li class="nav-item">
+                <NavLink href="/registeredclaims" class="nav-link nav-underline"
+                         @onclick="CloseMenu">
+                    Registered Claims
+                </NavLink>
+            </li>
+        </ul>
+
+        <div class="d-flex align-items-center ms-lg-3 px-3">
+            <RadzenIcon Icon="notifications" Style="font-size:1.5rem;" />
+            <RadzenIcon Icon="account_circle" Style="font-size:1.5rem; margin-left:1rem;" />
+        </div>
+    </div>
+</nav>
+
+@code {
+    private bool isOpen;
+
+    private void ToggleMenu()
+    {
+        isOpen = !isOpen;
+    }
+
+    private void CloseMenu()
+    {
+        isOpen = false;
+    }
+    private async Task Logout()
+    {
+        //await UserService.LogoutAsync();
+        //NavigationManager.NavigateTo("/account/login", true);
+    }
+}
+
+
